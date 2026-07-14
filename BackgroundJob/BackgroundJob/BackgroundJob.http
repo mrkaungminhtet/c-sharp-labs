@@ -1,0 +1,27 @@
+@BackgroundJob_HostAddress = http://localhost:5029
+
+POST {{BackgroundJob_HostAddress}}/api/emails
+Content-Type: application/json
+Accept: application/json
+
+{
+  "recipient": "user@example.com",
+  "subject": "Welcome",
+  "body": "<h1>Hello!</h1>",
+  "isHtml": true
+}
+
+###
+
+POST {{BackgroundJob_HostAddress}}/api/emails
+Content-Type: application/json
+Accept: application/json
+
+{
+  "recipient": "user@example.com",
+  "subject": "Plain-text message",
+  "body": "Hello!",
+  "isHtml": false
+}
+
+###
